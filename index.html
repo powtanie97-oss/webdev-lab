@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4a</title>
+</head>
+<body>
+
+    <div id="myElement">
+        <p id="myPara">Welcome to my website!</p>
+    </div>
+
+    <input type="text" id="userInput" placeholder="Enter a number">
+    <button onclick="checkInput()">Check</button>
+
+    <p id="demo"></p>
+
+    <script>
+        // Task 1: Change text [cite: 5]
+        document.getElementById("myPara").innerHTML = "Hello there!";
+
+        // Task 2: The function [cite: 9, 10]
+        function checkInput() {
+            let val = document.getElementById("userInput").value;
+            if (isNaN(val) || val === "") {
+                alert("Please insert a number!");
+            } else if (Number(val) < 10) {
+                alert("The number is lower than 10");
+            } else {
+                alert("The number is higher than 10");
+            }
+        }
+
+        // Task 3: The loop [cite: 17, 18, 20]
+        let text = "";
+        for (let i = 1; i <= 5; i++) {
+            text += "The number is " + i + "<br>";
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+
+</body>
+</html>
